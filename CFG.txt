@@ -1,0 +1,20 @@
+<Program>        -> palette <PaletteName> begin <Canvas> <Background> <Ground> <Statements> end
+
+<Canvas>         -> canvas <integer> <integer>
+<Background>     -> background <Color>
+<Ground>         -> ground <Color> height <integer>
+
+<Statements>     -> <Statement> <Statements>
+                  | <Statement>
+
+<Statement>      -> draw <Shape> with <Color> at ( <x> , <y> ) size ( <w> , <h> )
+
+<Shape>          -> circle | square | triangle | star | rectangle
+<Color>          -> red | blue | yellow | green | purple | orange
+<x>              -> <integer>
+<y>              -> <integer>
+<w>              -> <integer>
+<h>              -> <integer>
+
+<PaletteName>    -> PastelSet | NeonSet | BasicColors
+<integer>        -> 0 | 1 | … | 100

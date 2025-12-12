@@ -1,0 +1,14 @@
+Professor Test Guide - ArtLang
+
+Compile and run:
+> ghc Main.hs
+> .\Main.exe  (Windows PowerShell) or ./Main (Linux/macOS)
+
+Expected output samples:
+- Sunny scene (Canvas 100x100, SkyBlue background, Green ground height 20, list of draw calls)
+- Night scene (Canvas 100x100, DarkBlue background...)
+
+Suggested tests:
+- Add a Draw Square Blue at (5,5) size (10,10) in the sunnyScene list and recompile
+- Change background to White and re-run
+- Try negative coordinates (should still print, evaluator doesn't restrict coordinates)
